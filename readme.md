@@ -1,4 +1,4 @@
-# Auto Clicker
+# Nexus Auto Clicker
 
 This project is a small `PyAutoGUI` script that keeps watching your screen for a matching download button image and clicks it when it appears.
 
